@@ -1,0 +1,6 @@
+{
+  "name": "OpenLab 3D — Mô Hình Sinh Học Phân Tử (DNA & RNA)",
+  "description": "Phòng thí nghiệm ảo 3D OpenLab tương tác trực quan cấu trúc không gian phân tử RNA chuỗi xoắn đơn và DNA chuỗi xoắn kép chuẩn SGK KHTN 9 & Sinh học 9.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
